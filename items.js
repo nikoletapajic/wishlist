@@ -23,8 +23,8 @@ window.ITEMS = [
     category: "Board Games",
     status: "wish",
     image: "",
-    note: "A beautiful strategy game.",
-    links: [{ store: "Example store", url: "https://example.com" }]
+    note: "",
+    links: [{ store: "Link", url: "https://www.drustveneigre.rs/Wingspan-na-srpskom" }]
   },
   {
     name: "Example vinyl record",
@@ -41,7 +41,7 @@ window.ITEMS = [
     image: "",
     note: "",
     links: []
-  }
+  },
 {
   "name": "Tomorrow, and Tomorrow, and Tomorrow",
   "category": "Books",
